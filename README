@@ -1,0 +1,22 @@
+# Coffee Sales Analyzer
+
+## Overview
+This project calculates total revenue from coffee sales data using Python.
+
+It demonstrates:
+- Dictionary usage
+- Looping through keys and values
+- Function structure
+- Revenue calculation
+- Formatted output using f-strings
+
+## Example Data
+sales = {"Latte": 12, "Flat White": 9, "Espresso": 6, "Filter": 4}
+
+prices = {"Latte": 3.5, "Flat White": 3.2, "Espresso": 2.5, "Filter": 2.8}
+
+## Example Output
+Revenue: £XX.XX
+
+## Technologies
+- Python 3
